@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+tests/test_agents.py
+tests/test_detectors.py
+tests/test_local_connector.py
+warehouse_sentinel/__init__.py
+warehouse_sentinel/__main__.py
+warehouse_sentinel/config.py
+warehouse_sentinel.egg-info/PKG-INFO
+warehouse_sentinel.egg-info/SOURCES.txt
+warehouse_sentinel.egg-info/dependency_links.txt
+warehouse_sentinel.egg-info/requires.txt
+warehouse_sentinel.egg-info/top_level.txt

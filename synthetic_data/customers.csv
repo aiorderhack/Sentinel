@@ -1,0 +1,11 @@
+id,first_name,last_name,email,phone,dob,ssn,address,zip_code,country
+1,Alice,Johnson,alice.johnson@email.com,+1-555-234-5678,1985-03-14,123-45-6789,"123 Main St, Austin",78701,US
+2,Bob,Martinez,bob.martinez@corp.io,+1-555-876-5432,1990-07-22,987-65-4321,"456 Oak Ave, Denver",80202,US
+3,Carol,Williams,carol.w@webmail.net,+44-20-7946-0958,1978-11-03,456-78-9012,"789 Pine Rd, Portland",97201,US
+4,David,Chen,d.chen@techco.com,+1-555-111-2233,1995-01-30,321-54-9876,"321 Elm St, Seattle",98101,US
+5,Eva,Torres,eva.torres@sample.org,+34-91-123-4567,1982-09-18,654-32-1098,"Calle Mayor 10, Madrid",,ES
+6,Frank,Nguyen,frank.n@mailbox.io,+1-555-999-0001,1988-06-05,789-01-2345,"900 Cedar Blvd, Chicago",60601,US
+7,Grace,Kim,grace.kim@domain.com,+82-2-1234-5678,1993-12-25,012-34-5678,"12 Maple Dr, Boston",02101,US
+8,Henry,Patel,h.patel@inbox.net,+1-555-444-7890,1970-04-17,345-67-8901,"500 Walnut Ln, Miami",33101,US
+9,Isabel,Rossi,i.rossi@euromail.it,+39-06-1234567,1987-08-09,678-90-1234,"Via Roma 5, Houston",77001,US
+10,Jack,Brown,jack.b@quickmail.com,+1-555-777-3344,1999-02-28,901-23-4567,"88 Birch St, Phoenix",85001,US

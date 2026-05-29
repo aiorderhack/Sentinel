@@ -1,0 +1,9 @@
+product_id,name,category,price,stock,sku,warehouse_zone
+PRD001,Laptop Pro 15,Electronics,1299.99,45,SKU-LP-001,Zone-A
+PRD002,Wireless Mouse,Peripherals,29.99,200,SKU-WM-002,Zone-B
+PRD003,USB-C Hub,Peripherals,49.99,150,SKU-UC-003,Zone-B
+PRD004,Monitor 27in,Electronics,399.00,30,SKU-MN-004,Zone-A
+PRD005,Mechanical Keyboard,Peripherals,89.99,80,SKU-MK-005,Zone-B
+PRD006,Webcam HD,Peripherals,59.99,120,SKU-WC-006,Zone-C
+PRD007,Desk Lamp,Accessories,24.99,300,SKU-DL-007,Zone-C
+PRD008,Laptop Stand,Accessories,39.99,90,SKU-LS-008,Zone-C

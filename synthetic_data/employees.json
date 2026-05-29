@@ -1,0 +1,50 @@
+[
+  {
+    "employee_id": "EMP001",
+    "full_name": "Sarah Connor",
+    "email": "sarah.connor@company.com",
+    "phone": "+1-555-101-2020",
+    "department": "Engineering",
+    "salary": 95000,
+    "ssn": "234-56-7890",
+    "bank_account": "1234567890123456",
+    "hire_date": "2019-06-01",
+    "manager_id": "EMP010"
+  },
+  {
+    "employee_id": "EMP002",
+    "full_name": "James Reese",
+    "email": "j.reese@company.com",
+    "phone": "+1-555-202-3030",
+    "department": "Finance",
+    "salary": 88000,
+    "ssn": "345-67-8901",
+    "bank_account": "9876543210987654",
+    "hire_date": "2020-03-15",
+    "manager_id": "EMP011"
+  },
+  {
+    "employee_id": "EMP003",
+    "full_name": "Root Admin",
+    "email": "root@company.com",
+    "phone": "+1-555-000-0000",
+    "department": "IT",
+    "salary": 120000,
+    "ssn": "456-78-9012",
+    "bank_account": "1111222233334444",
+    "hire_date": "2015-01-01",
+    "manager_id": null
+  },
+  {
+    "employee_id": "EMP004",
+    "full_name": "Maria Vasquez",
+    "email": "m.vasquez@company.com",
+    "phone": "+1-555-303-4040",
+    "department": "HR",
+    "salary": 72000,
+    "ssn": "567-89-0123",
+    "bank_account": "5555666677778888",
+    "hire_date": "2021-09-10",
+    "manager_id": "EMP012"
+  }
+]

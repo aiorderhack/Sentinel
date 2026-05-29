@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(ls \"$env:USERPROFILE\\\\.claude\\\\\" 2>$null)",
+      "PowerShell($env:ANTHROPIC_API_KEY; $env:ANTHROPIC_AUTH_TOKEN; $env:CLAUDE_CODE_ENTITLEMENT_TOKEN)",
+      "PowerShell($env:ANTHROPIC_API_KEY)",
+      "PowerShell($env:ANTHROPIC_AUTH_TOKEN)",
+      "PowerShell($env:CLAUDE_CODE_ENTITLEMENT_TOKEN)",
+      "PowerShell($env:CLAUDECODE = $null; $env_copy = [System.Environment]::GetEnvironmentVariables\\(\\); claude --help 2>&1 | Select-Object -First 20)",
+      "PowerShell($env:CLAUDECODE = $null; claude -p \"say hello\" --output-format text 2>&1)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\([k for k in d.keys\\(\\)]\\)\")",
+      "PowerShell($env2 = @{}; [System.Environment]::GetEnvironmentVariables\\(\\).GetEnumerator\\(\\) | Where-Object { $_.Key -notin @\\(\"CLAUDECODE\",\"CLAUDE_CODE_SESSION_ID\",\"CLAUDE_CODE_SDK_HAS_HOST_AUTH\",\"CLAUDE_CODE_SDK_HAS_OAUTH_REDIRECT\"\\) } | ForEach-Object { $env2[$_.Key] = $_.Value }; $psi = New-Object System.Diagnostics.ProcessStartInfo; $psi.FileName = \"claude\"; $psi.Arguments = \"--print --output-format text\"; $psi.RedirectStandardInput = $true; $psi.RedirectStandardOutput = $true; $psi.RedirectStandardError = $true; $psi.UseShellExecute = $false; $psi.Environment.Clear\\(\\); foreach \\($k in $env2.Keys\\) { $psi.Environment[$k] = $env2[$k] }; $p = [System.Diagnostics.Process]::Start\\($psi\\); $p.StandardInput.WriteLine\\(\"say hello\"\\); $p.StandardInput.Close\\(\\); $out = $p.StandardOutput.ReadToEnd\\(\\); $err = $p.StandardError.ReadToEnd\\(\\); $p.WaitForExit\\(15000\\); \"EXIT: $\\($p.ExitCode\\)\"; \"STDOUT: $out\"; \"STDERR: $err\")",
+      "Bash(.venv/Scripts/python.exe:*)"
+    ]
+  }
+}
